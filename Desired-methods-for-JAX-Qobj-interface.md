@@ -1,4 +1,4 @@
-As detailed in this[https://araza6.github.io/posts/qobj-jax-interface/] blog, our aim is to **fully** interface QuTiP with JAX (or some other auto diff library). 
+As detailed in [this](https://araza6.github.io/posts/qobj-jax-interface/) blog, our aim is to **fully** interface QuTiP with JAX (or some other auto diff library). 
 
 I am detailing the bottlenecks that keep us from interfacing JAX and QuTiP. Obviously, they don't work. Then the methods that work are listed by writing our own lightweight QuTiP -- an approach we are taking now
 
