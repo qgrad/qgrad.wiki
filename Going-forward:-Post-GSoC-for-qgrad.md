@@ -5,9 +5,10 @@ auto differentiation of of a subset of common quantum routines
 available in QuTiP. Looking ahead, the aim is to **fully** interface
 QuTiP with qgrad.
 
+## JAX <> QuTiP
 At the moment, qgrad uses JAX as its backend and there are
 some interfacing issues that need to be overcome if JAX is to
-be used. These interfacing issues are detailed in this
+be used. These interfacing issues are fully detailed in this
 [blog post](https://araza6.github.io/posts/qobj-jax-interface/)
 
 Apart from JAX, there are two other major autodiff libraries: 
