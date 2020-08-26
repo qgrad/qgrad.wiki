@@ -60,7 +60,7 @@ look at the gradient expression that
 JAX uses. 
 
 
-We can probably add a keyword argument to grad calls in `qgrad`
-for `jax2tex` in qgrad that allows the user to look at the
+We can probably add a boolean keyword argument to grad calls in `qgrad`
+for `jax2tex` that allows the user to look at the
 analytical expressions, they are trying to autodifferentiate. 
 This should also be very useful for debugging. 
