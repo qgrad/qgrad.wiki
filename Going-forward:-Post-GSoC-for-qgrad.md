@@ -34,8 +34,17 @@ directions are as follows
 
 ## (Auto)Differentiating the evolution of a Schrodinger's Equation
 
-Autodiff of the evolution of Schrodinger equation would involve
-differentiating through a sequence of Ordinary 
+Natural design for this idea would be to have your Schrodinger's 
+equation as a python function. This is available in QuTiP's
+`mesolve`. QuTiP also allows the user to provide the list of 
+time steps via the list `times`. The challenge now is to be able
+to differentiate this equation in time and calculate the derivative
+at say all the times that were passed in the `times` list.
+
+To do this, we would need to pass the Schrodinger equation representation
+into a framework that allows autodiff, such as JAX. There is a  nice
+[GSoC 2019 project](https://dpananos.github.io/posts/2019/05/blog-post-14/)
+blog post by a student explaining how this could be done for a general ODE
 
 
 ## [Enhancement] JAX-2-tex
@@ -48,9 +57,3 @@ the way. JAX-2-tex can allow users to
 look at the gradient expression that
 JAX uses. 
 https://twitter.com/sschoenholz/status/1297933277735469057
-
-Also see Pennylane’s 
-KerasLayer(qnode, weight_shapes, output_dim)
-Converts a QNode() to a Keras Layer.
-
-Here: https://pennylane.readthedocs.io/en/stable/code/qml_qnn.html
