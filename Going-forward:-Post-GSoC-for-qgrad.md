@@ -53,7 +53,14 @@ During the autodiff of quantum routines,
 it might be very instructive to see what autodiff
 does under the hood and get the mathematical 
 expressions that autodiff is utilizing along
-the way. JAX-2-tex can allow users to 
+the way. 
+[JAX-2-tex](https://github.com/google-research/google-research/tree/master/jax2tex)
+can allow users to 
 look at the gradient expression that
 JAX uses. 
-https://twitter.com/sschoenholz/status/1297933277735469057
+
+
+We can probably add a keyword argument to grad calls in `qgrad`
+for `jax2tex` in qgrad that allows the user to look at the
+analytical expressions, they are trying to autodifferentiate. 
+This should also be very useful for debugging. 
